@@ -49,7 +49,7 @@ function reviewCard(r) {
   id.append(el("b", null, r.name), el("small", null, r.place));
   who.append(el("span", "t-avatar", r.name.trim()[0] || "?"), id, el("span", "t-dept", DEPT[r.dept]));
   card.append(stars, el("blockquote", null, r.text), who);
-  if (r.sample) card.append(el("span", "t-sample", "Sample – replace with real review"));
+ 
   return card;
 }
 
